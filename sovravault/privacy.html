@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SovraVault: Offline Pass</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f4f1ea; color: #1d1f23; margin: 0; padding: 40px 20px; line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 26px; color: #1f4b99; }
+    p, li { color: #3c4043; }
+    code { background: #e8e2d5; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    a { color: #1f4b99; }
+    .meta { color: #5f6368; font-size: 14px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy — SovraVault: Offline Pass</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 15, 2026 &nbsp;|&nbsp;
+      <strong>Developer Contact:</strong> <a href="mailto:jackalabsapps@gmail.com">jackalabsapps@gmail.com</a> &nbsp;|&nbsp;
+      <strong>Bundle / Package ID:</strong> <code>com.umutcan.sovravault</code>
+    </p>
+
+    <h2>1. Zero-Cloud Vault Data — 100% On-Device Encryption</h2>
+    <p>SovraVault is engineered around a strict <strong>Zero-Cloud architecture for your vault data</strong>. All passwords, crypto recovery seed phrases, payment cards/IBANs, secret notes, and private documents/photos are encrypted <strong>only on your device</strong> and never leave it for any cloud sync, account login, or developer server.</p>
+    <ul>
+      <li><strong>Cryptography:</strong> Your 256-bit master encryption key is generated via hardware CSPRNG and stored exclusively inside <strong>iOS Keychain</strong> or <strong>Android Keystore</strong>. Vault items and imported documents/photos are encrypted using authenticated <strong>AES-256-GCM</strong> with a unique random IV per write.</li>
+      <li><strong>No Account / No Server:</strong> SovraVault has no backend database, no user registration, and no cloud backup server.</li>
+      <li><strong>On-Device Memory Protection:</strong> Decrypted vault secrets live in volatile memory (RAM) only while unlocked and are wiped when locked or moved to background.</li>
+      <li><strong>Offline Encrypted Backups:</strong> Optional <code>.sovravault</code> backup exports are encrypted locally using a user-chosen passphrase with <strong>PBKDF2-HMAC-SHA256</strong> (100,000 iterations) + <strong>AES-256-GCM</strong> and shared solely where you direct via the system share sheet.</li>
+    </ul>
+
+    <h2>2. Permissions Used (Minimal Necessary Set)</h2>
+    <ul>
+      <li><strong>Biometrics (Face ID / Fingerprint):</strong> Requested only to unlock your local vault. Biometric templates stay inside OS hardware and are never accessible to the app.</li>
+      <li><strong>Photo Library / Document Picker (Pro Docs Vault):</strong> Accessed strictly on user action when importing private images or PDFs into SovraVault's encrypted local app container.</li>
+    </ul>
+
+    <h2>3. Advertising &amp; Consent (Google AdMob, UMP &amp; Apple ATT)</h2>
+    <p>While your <strong>vault data never touches any network</strong>, free tiers of SovraVault include <strong>Google Mobile Ads (AdMob)</strong> for banner, infrequent interstitial, and optional rewarded ads (to unlock extra free item slots).</p>
+    <ul>
+      <li><strong>GDPR / UMP:</strong> In regions requiring consent (EEA/UK/Switzerland), Google's User Messaging Platform asks your preference before serving personalized ads.</li>
+      <li><strong>iOS App Tracking Transparency (ATT):</strong> On iOS, the app prompts for permission before accessing IDFA. If declined, only non-personalized ads are requested.</li>
+      <li>Upgrading to <strong>SovraVault Pro</strong> permanently removes all ads. <strong>Remove Ads</strong> removes banner and interstitial ads.</li>
+    </ul>
+
+    <h2>4. In-App Purchases</h2>
+    <p>One-time non-consumable purchases (<code>com.umutcan.sovravault.pro_lifetime</code> and <code>com.umutcan.sovravault.remove_ads</code>) are processed directly through <strong>Apple App Store (StoreKit)</strong> or <strong>Google Play Billing</strong>. SovraVault never collects or stores payment details.</p>
+
+    <h2>5. Contact</h2>
+    <p>For privacy inquiries, contact: <a href="mailto:jackalabsapps@gmail.com">jackalabsapps@gmail.com</a>.</p>
+    <p><a href="./">← Back to SovraVault Support</a></p>
+  </div>
+</body>
+</html>
