@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nullbar — Privacy Policy</title>
+  <style>
+    :root { --bg: #000000; --card: #0c0d10; --border: #20242b; --amber: #ff6b00; --text: #f4f4f5; --muted: #9ca3af; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 36px 20px; line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .badge { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1.6px; color: var(--amber); border: 1px solid rgba(255,107,0,0.45); background: rgba(255,107,0,0.12); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: 30px; margin: 0 0 6px; }
+    p.date { color: var(--muted); font-size: 13px; margin: 0 0 24px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-bottom: 14px; }
+    h2 { font-size: 16px; color: var(--amber); margin: 0 0 8px; }
+    p, li { color: #d4d4d8; font-size: 14px; }
+    ul { padding-left: 20px; margin: 6px 0; }
+    a { color: var(--amber); }
+    footer { margin-top: 28px; font-size: 13px; color: #71717a; border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">PRIVACY POLICY · COM.UMUTCAN.NULLBAR</span>
+    <h1>Nullbar Privacy Policy</h1>
+    <p class="date">Effective Date: December 23, 2026 · Publisher: JackaLabs Apps (Jackalabsapps)</p>
+
+    <section>
+      <h2>1. Zero Accounts, Zero Cloud Storage</h2>
+      <p>Nullbar operates without user accounts, cloud databases, login systems, or developer-operated backend servers. We do not collect, store, or transmit your personal records to any JackaLabs server.</p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li><strong>Inventory, Incident Logs &amp; Preferences:</strong> Stored locally inside an on-device SQLite database (<code>nullbar_v1.db</code>).</li>
+        <li><strong>Encrypted Medical ID &amp; Blood Type Vault:</strong> Encrypted on-device using <strong>AES-256-GCM</strong> with a random 256-bit key stored in the platform hardware-backed keystore (iOS Keychain / Android Keystore via <code>expo-secure-store</code>, accessible only on your device).</li>
+        <li><strong>Optional Offline Map Packs:</strong> When you explicitly request a regional map download while online, map vector tiles are fetched directly from OpenFreeMap (<code>tiles.openfreemap.org</code>, © OpenStreetMap contributors, ODbL) and cached locally on your device.</li>
+      </ul>
+      <p>You can delete your incident logs, offline map packs, or uninstall the app at any time to permanently erase all local data.</p>
+    </section>
+
+    <section>
+      <h2>3. Device Permissions Used Locally</h2>
+      <ul>
+        <li><strong>Bluetooth Low Energy:</strong> Used solely on-device in Rubble Mode to broadcast and scan proximity emergency beacons. No BLE scan history is uploaded anywhere.</li>
+        <li><strong>Location (When In Use):</strong> Used solely on-device for compass bearing, offline coordinates, meeting-point distance, and selecting your offline map region.</li>
+        <li><strong>Camera (Flashlight):</strong> Used solely to control the device LED torch for SOS Morse signaling. No photos or videos are recorded or uploaded.</li>
+        <li><strong>Biometrics (Face ID / Fingerprint):</strong> Handled entirely by your operating system to unlock your encrypted medical vault.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Advertising (Banner-Only, Non-Crisis Screens Only)</h2>
+      <p>To keep all life-saving features free forever without subscriptions, the free version of Nullbar displays subtle <strong>banner ads only</strong> provided by <strong>Google AdMob</strong> strictly on non-crisis preparation tabs (Gear, Tools, Ready) when your device is online and you have not purchased Nullbar Pro.</p>
+      <p>Google AdMob may collect and process limited technical identifiers to serve ads and measure performance, including:</p>
+      <ul>
+        <li><strong>Device ID / Advertising Identifier</strong> (IDFA on iOS only with App Tracking Transparency consent; Advertising ID on Android)</li>
+        <li><strong>Advertising Data / App Interactions</strong> (banner impressions and clicks)</li>
+      </ul>
+      <p>Nullbar contains <strong>no interstitial ads</strong> and <strong>no rewarded ads</strong>. Ads are strictly excluded from all crisis screens (panic decision trees, Rubble Mode, Incident Log &amp; Handoff QR, Encrypted Vault, Offline Map, and SOS Morse). Purchasing the one-time lifetime upgrade (<code>com.umutcan.nullbar.pro_lifetime</code>) removes all banner ads. Data transmitted by Google AdMob is encrypted in transit using HTTPS/TLS. For more information, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&apos;s Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>5. In-App Purchases</h2>
+      <p>Nullbar Pro (<code>com.umutcan.nullbar.pro_lifetime</code>) is processed securely by Apple App Store or Google Play Billing. JackaLabs Apps does not receive or store your payment card details. Entitlement status is cached locally so Pro continues to work completely offline.</p>
+    </section>
+
+    <section>
+      <h2>6. Children&apos;s Privacy &amp; Contact</h2>
+      <p>Nullbar is not directed toward children under 13 and does not knowingly collect personal information from children. If you have questions about this policy, contact us at:</p>
+      <p><strong>JackaLabs Apps</strong> — <a href="mailto:jackalabsapps@gmail.com">jackalabsapps@gmail.com</a></p>
+    </section>
+
+    <footer><a href="./">← Back to Nullbar Support</a> · <a href="../">All JackaLabs Apps</a></footer>
+  </div>
+</body>
+</html>
