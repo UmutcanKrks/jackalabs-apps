@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nullbar — Support &amp; Offline Crisis Assistant</title>
+  <title>Nullbar — Support &amp; Offline Field Utility</title>
   <style>
-    :root { --bg: #000000; --card: #0c0d10; --border: #20242b; --amber: #ff6b00; --text: #f4f4f5; --muted: #9ca3af; --red: #ff2d2d; }
+    :root { --bg: #000000; --card: #0c0d10; --border: #20242b; --amber: #ff6b00; --text: #f4f4f5; --muted: #9ca3af; }
     * { box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 36px 20px; line-height: 1.65; }
     .wrap { max-width: 760px; margin: 0 auto; }
@@ -15,8 +15,6 @@
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; }
     .card h2 { font-size: 17px; margin: 0 0 8px; color: var(--amber); }
     .card p, .card li { color: #d4d4d8; font-size: 14px; margin: 6px 0; }
-    .warn { border-color: rgba(255,45,45,0.45); background: rgba(255,45,45,0.08); }
-    .warn h2 { color: var(--red); }
     a { color: var(--amber); text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
     .nav { margin-top: 24px; display: flex; gap: 14px; flex-wrap: wrap; }
@@ -29,22 +27,22 @@
   <div class="wrap">
     <span class="badge">0 BARS · OFFLINE-FIRST · JACKALABS APPS</span>
     <h1>Nullbar Support</h1>
-    <p class="lead">Serverless, offline-first emergency decision engine, Rubble Mode BLE beacon &amp; whistle, EMS handoff QR, encrypted medical ID vault, and offline readiness toolkit in 50 languages.</p>
+    <p class="lead">Serverless, offline-first outdoor, camping &amp; power-outage toolkit: compass, OpenFreeMap vector caching, 3.2 kHz acoustic whistle &amp; BLE proximity beacon, SOS Morse torch, field event log QR, encrypted contact vault, and 72h battery budget in 50 languages.</p>
 
-    <div class="card warn">
-      <h2>Important Medical &amp; Safety Notice</h2>
-      <p>Nullbar decision trees and emergency guides marked <strong>DRAFT</strong> are informational reference aids awaiting independent clinical review. They are NOT a substitute for professional medical training, emergency dispatch instructions, or certified first aid. Always prioritize scene safety and call your local emergency number (e.g., 112, 911, 999) whenever possible.</p>
-      <p>Water filtration removes particulates/debris and does <strong>not</strong> equal disinfection. In gas leaks, electrical hazards, or damaged structures, evacuate immediately instead of attempting repairs.</p>
+    <div class="card">
+      <h2>Safety Notice</h2>
+      <p>Nullbar is a general preparedness and outdoor utility — it is <strong>not</strong> a medical app or medical device and does not provide clinical advice or diagnosis. Always follow official local guidance and call your local emergency number (e.g., 112, 911, 999) when needed.</p>
+      <p>Water filtration removes particulates and does <strong>not</strong> equal disinfection. In gas leaks, electrical hazards, or damaged structures, evacuate immediately instead of attempting repairs.</p>
     </div>
 
     <div class="card">
       <h2>Frequently Asked Questions</h2>
       <ul>
-        <li><strong>Does Nullbar work in airplane mode?</strong> Yes. All core decision trees, single inventory, SQLite search, incident log &amp; handoff QR, encrypted medical vault, compass, and SOS Morse tools work on-device with zero network or account required.</li>
-        <li><strong>How does Rubble Mode BLE scanning work?</strong> Nullbar broadcasts and detects a Bluetooth Low Energy SOS service while in the foreground. Concrete, steel, and obstructions severely distort radio signals — the 5-tier bar indicator shows approximate signal strength only and never promises an exact distance or location. On iOS, background BLE advertising and Wi-Fi Direct are restricted by the operating system.</li>
-        <li><strong>How do offline maps work?</strong> While online, you can optionally cache a regional vector map pack (~55×55 km) via OpenFreeMap (© OpenStreetMap contributors, ODbL). Cached packs stay on your device for offline viewing.</li>
-        <li><strong>How do I restore Nullbar Pro?</strong> Open the <em>Ready</em> tab → <em>Nullbar Pro</em> → tap <em>Restore Purchases</em>. Nullbar uses a single one-time lifetime purchase (<code>com.umutcan.nullbar.pro_lifetime</code>) with no subscriptions. All life-saving features stay free forever.</li>
-        <li><strong>Why are banner ads shown on some tabs?</strong> Free users who are online may see a single small banner ad strictly on non-crisis preparation screens (Gear, Tools, Ready). Ads are architecturally excluded from all crisis, panic, rubble mode, SOS, incident log, map, and vault screens.</li>
+        <li><strong>Does Nullbar work in airplane mode?</strong> Yes. All core guides, gear checklist, SQLite search, field event log &amp; QR, encrypted contact vault, compass, battery budget, and SOS Morse tools work on-device with zero network or account required.</li>
+        <li><strong>How does Beacon Mode BLE scanning work?</strong> Nullbar broadcasts and detects a Bluetooth Low Energy proximity signal while in the foreground. Concrete, steel, and obstructions distort radio signals — the 5-tier bar indicator shows approximate signal strength only and never promises an exact distance or location.</li>
+        <li><strong>How do offline maps work?</strong> While online, you can optionally cache a regional vector map pack (~55×55 km) via OpenFreeMap (© OpenStreetMap contributors, ODbL) for offline viewing.</li>
+        <li><strong>How do I restore Nullbar Pro?</strong> Open the <em>Ready</em> tab → <em>Nullbar Pro</em> → tap <em>Restore Purchases</em>. Nullbar uses a single one-time lifetime purchase (<code>com.umutcan.nullbar.pro_lifetime</code>) with no subscriptions.</li>
+        <li><strong>Why are banner ads shown on some tabs?</strong> Free users who are online may see a single small banner ad strictly on preparation tabs (Gear, Tools, Ready). Ads are excluded from field tools (Beacon, SOS, Field Log, Map, Vault, and Guides).</li>
       </ul>
     </div>
 
